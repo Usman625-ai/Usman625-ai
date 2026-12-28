@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&text=Usman%20Hussain&fontSize=60&fontColor=00FFAA&animation=twinkling&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&text=Usman%20Hussain&fontSize=60&fontColor=00FFAA&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Resilient%2C%20Security-First%20Backends&descAlignY=58&descSize=18" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&color=00FFAA&center=true&vCenter=true&width=800&lines=Java+%2B+Spring+Boot+%2B+Spring+Security;React+%2B+React+Native+%2B+TypeScript;Learning+System+Design;300%2B+DSA+Solved+%F0%9F%94%A5)](https://git.io/typing-svg)
 
@@ -20,14 +20,11 @@
 
 ## 🧭 About Me
 
-```yaml
-name:      Usman Hussain Siddiqui
-role:      Backend Developer | Full-Stack Engineer
-studying:  BS Computer Science, University of Karachi (2024-2028)
-learning:  System Design
-community: Microsoft Learn Student Ambassador
-status:    Open to Software Engineering internships 🟢
-```
+Software Engineer architecting resilient, security-conscious and maintainable applications. My core is server-side Java and Spring Boot, with React and React Native on the client side.
+
+- 🔐 I gravitate towards concurrency, data consistency and defensive API design
+- 🧠 Deepening my command of system design, with 300+ DSA problems solved
+- 🟢 Receptive to software engineering opportunities
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&height=2" width="100%"/>
 
